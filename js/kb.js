@@ -54,22 +54,6 @@ window.STORE_KB = {
         en: "A gym app in Arabic: a complete workout plan, a library of 51 exercises shown as anatomical animation, where the body highlights the muscles each exercise works, a «My Body» section where you log weight and measurements and it works out body-fat percentage and calories, and a «My Progress» section that tracks what you did. Everything is saved on your device and it works offline."
       }
     },
-    drphone: {
-      ar: ["دكتور فون", "د. فون", "دكتورفون", "صيانه", "صيانة", "استلام اجهزه", "استلام أجهزة", "محل موبايل"],
-      en: ["dr phone", "drphone", "doctor phone", "repair", "repairs", "phone repair", "intake"],
-      tag: { en: "Phone-repair intake notebook with QR codes" },
-      summary: {
-        en: "An app for a phone-repair shop: record the customer, the device and the fault, and it gives you a code and a QR for each device. Look the device up by its code at any time and mark it as handed over. Works offline and keeps everything on the device itself."
-      }
-    },
-    asas: {
-      ar: ["اساس", "أساس", "تأسيس", "تاسيس", "حروف", "اطفال", "أطفال"],
-      en: ["asas", "foundation", "basics", "letters", "kids", "children"],
-      tag: { en: "Arabic, maths and English foundations for children" },
-      summary: {
-        en: "A foundations app for children: Arabic letters, numbers and arithmetic, and English letters. Lessons in order, a quiz after every lesson, and stars that add up as you finish. Good for review at home or in class, and it works offline."
-      }
-    },
     "metro-run": {
       ar: ["جري المترو", "المترو", "مترو", "جري", "عداء"],
       en: ["metro run", "metro", "runner", "subway", "endless runner"],
