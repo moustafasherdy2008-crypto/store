@@ -143,9 +143,9 @@
       icon192: "assets/icons/store-192.png",
       icon512: "assets/icons/store-512.png",
       web: "https://moustafasherdy2008-crypto.github.io/store/",
-      apk: "https://github.com/moustafasherdy2008-crypto/store/releases/download/v1.1/MyAppsStore-1.1.apk",
+      apk: "https://github.com/moustafasherdy2008-crypto/store/releases/download/v1.3/MyAppsStore-1.3.apk",
       bytes: 45956,
-      version: "1.1",
+      version: "1.3",
       featured: false,
       flag: "جديد",
       gradient: "linear-gradient(135deg,#04120c 0%,#0f7a4f 100%)"
