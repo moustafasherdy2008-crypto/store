@@ -150,14 +150,10 @@ a:focus-visible,button:focus-visible,.card:focus-visible{outline:2px solid var(-
 /* ---------- chips ---------- */
 .chips{
   display:flex;
+  flex-wrap:wrap;
   gap:8px;
-  overflow-x:auto;
-  scrollbar-width:none;
-  padding:14px 14px 2px;
-  margin:0 -14px;
-  -webkit-overflow-scrolling:touch;
+  padding:14px 0 2px;
 }
-.chips::-webkit-scrollbar{display:none}
 .chip{
   flex:none;
   display:inline-flex;
