@@ -132,6 +132,23 @@
       featured: false,
       flag: "",
       gradient: "linear-gradient(135deg,#0b4a39 0%,#0f7355 100%)"
+    },
+    {
+      id: "store",
+      name: "متجر تطبيقاتي",
+      short: "المتجر نفسه كتطبيق أندرويد",
+      tagline: "نفس المتجر اللي بتفتحه من المتصفح، بس كتطبيق على الموبايل.",
+      desc: "تطبيق المتجر: بيفتح على كل تطبيقاتك في مكان واحد، وتقدر تحمّل أي تطبيق أو تفتح نسخته اللي في المتصفح. نفس المحتوى اللي في صفحة المتجر بالظبط، وبيشتغل من غير إنترنت بعد أول فتح.",
+      cat: "أدوات",
+      icon192: "assets/icons/store-192.png",
+      icon512: "assets/icons/store-512.png",
+      web: "https://moustafasherdy2008-crypto.github.io/store/",
+      apk: "https://github.com/moustafasherdy2008-crypto/store/releases/download/v1.1/MyAppsStore-1.1.apk",
+      bytes: 45956,
+      version: "1.1",
+      featured: false,
+      flag: "جديد",
+      gradient: "linear-gradient(135deg,#04120c 0%,#0f7a4f 100%)"
     }
   ];
 
