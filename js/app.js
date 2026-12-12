@@ -41,9 +41,9 @@
       icon192: "assets/icons/millionaire-192.png",
       icon512: "assets/icons/millionaire-512.png",
       web: "https://moustafasherdy2008-crypto.github.io/millionaire/",
-      apk: null,
-      bytes: null,
-      version: null,
+      apk: "https://github.com/moustafasherdy2008-crypto/millionaire/releases/latest/download/Millionaire-Coupon-1.0.apk",
+      bytes: 3028948,
+      version: "1.0",
       featured: true,
       flag: "جديد",
       gradient: "linear-gradient(135deg,#05081a 0%,#122a63 55%,#1d3f96 100%)"
