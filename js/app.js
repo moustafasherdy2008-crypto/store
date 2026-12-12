@@ -5,6 +5,8 @@
    لو التطبيق لسه من غير APK: خلي apk و bytes و version بـ null،
    والكارت هيعرض «فتح» بس والحجم هيبقى «ويب».
    لو التطبيق مش عايزينه يظهر لزوار أندرويد: android: false.
+   كل أزرار التحميل بتبقى «تحميل للأندرويد» وبتفتح في تاب جديد. لو احتجت
+   نص تاني: apkLabel، ولو عايز تنزيل مباشر من غير تاب: apkNewTab: false.
    (الافتراضي إنه بيظهر للكل، والعدّادات والأقسام والبانر كلهم
    بيتحسبوا من القائمة الظاهرة بس.)
    ------------------------------------------------------------------ */
@@ -31,10 +33,10 @@
     },
     {
       id: "millionaire",
-      name: "من سيربح المليون",
-      short: "لعبة أسئلة بجوائز تصاعدية لحد المليون",
-      tagline: "لعبة أسئلة على طريقة المسابقات، ١٢٦ سؤال في سبع تصنيفات.",
-      desc: "لعبة أسئلة على طريقة المسابقات التلفزيونية: ١٢٦ سؤال في سبع تصنيفات (معلومات عامة، تاريخ، جغرافيا، علوم، رياضة، فن وترفيه، طب وتمريض)، خمسة عشر سؤال في كل جولة، و٤٥ ثانية لكل سؤال. معاك أربع وسائل مساعدة: حذف إجابتين، اتصال بصديق، الجمهور، وتغيير السؤال. نقطتا أمان عند السؤال ٥ و١٠، وسلم جوائز بيوصل للمليون، وأفضل نتيجة ليك محفوظة على جهازك. بيشتغل من غير إنترنت بعد أول تحميل.",
+      name: "من سيربح الكوبون",
+      short: "لعبة أسئلة تكسب بيها كوبونات وتشتري بيها أنماط",
+      tagline: "خمسة عشر سؤالًا، خمسة كوبونات لكل إجابة صح، ومتجر أنماط تشتريها بكوبوناتك.",
+      desc: "لعبة أسئلة على طريقة المسابقات: ١٢٦ سؤال في سبع تصنيفات (معلومات عامة، تاريخ، جغرافيا، علوم، رياضة، فن وترفيه، طب وتمريض)، ١٥ سؤال في الجولة و٤٥ ثانية لكل سؤال، ونقطتا أمان عند السؤال ٥ و١٠. معاك أربع وسائل مساعدة: حذف إجابتين، اتصال بصديق، الجمهور، وتغيير السؤال. كل إجابة صح بتاخد عليها ٥ كوبونات، وفي آخر الجولة مكافأة على حسب اللي وصلته، والجولة الكاملة بتوصل ٥٠٠ كوبون. الكوبونات بتشتري بيها أنماط ألوان من المتجر (٧ أنماط)، ورصيدك والأنماط اللي اشتريتها محفوظين على جهازك. بيشتغل من غير إنترنت بعد أول تحميل.",
       cat: "ألعاب",
       icon192: "assets/icons/millionaire-192.png",
       icon512: "assets/icons/millionaire-512.png",
@@ -50,15 +52,15 @@
       id: "gymverse",
       name: "GYMVERSE",
       short: "خطة تمرين ومكتبة تمارين وقياسات جسمك",
-      tagline: "خطة تمرين عربية كاملة، ٥١ تمرين بأنيميشن، ومتابعة للتمرين والوزن.",
-      desc: "تطبيق الجيم بتاعك: خطة تمرين كاملة بالعربي، ومكتبة فيها ٥١ تمرين بأنيميشن بيوضّح الحركة، وقسم «جسمي» تسجّل فيه الوزن والقياسات ويحسب لك نسبة الدهون والسعرات، وقسم «تقدّمي» تتابع فيه اللي عملته. كله محفوظ على جهازك وبيشتغل من غير إنترنت.",
+      tagline: "خطة تمرين عربية كاملة، ٥١ تمرين بأنيميشن تشريحي، ومتابعة للتمرين والوزن.",
+      desc: "تطبيق الجيم بتاعك: خطة تمرين كاملة بالعربي، ومكتبة فيها ٥١ تمرين بأنيميشن تشريحي: جسم بيوضّح العضلات اللي بتشتغل في كل تمرين، وقسم «جسمي» تسجّل فيه الوزن والقياسات ويحسب لك نسبة الدهون والسعرات، وقسم «تقدّمي» تتابع فيه اللي عملته. كله محفوظ على جهازك وبيشتغل من غير إنترنت.",
       cat: "صحة",
       icon192: "assets/icons/gymverse-192.png",
       icon512: "assets/icons/gymverse-512.png",
       web: "https://moustafasherdy2008-crypto.github.io/gymverse/",
-      apk: null,
-      bytes: null,
-      version: null,
+      apk: "https://github.com/moustafasherdy2008-crypto/gymverse/releases/latest/download/GYMVERSE-1.0.apk",
+      bytes: 300870,
+      version: "1.0",
       featured: true,
       flag: "جديد",
       gradient: "linear-gradient(135deg,#0a0c08 0%,#2b3a12 100%)"
@@ -169,6 +171,10 @@
     }
   ];
 
+  /* نفس البيانات دي بيقراها مساعد المتجر (js/assistant.js) عشان يجاوب
+     عن التطبيقات من غير ما نحتفظ بنسخة تانية منها في مكان تاني. */
+  window.STORE_APPS = APPS;
+
   /* ترتيب الأقسام في الشريط. أي قسم جديد مش مذكور هنا هيظهر في الآخر
      تلقائيًا، فمش لازم تعدّل حاجة لما تضيف تطبيق بقسم جديد. */
   var CAT_ORDER = ["تعليم", "دين", "ألعاب", "أعمال", "صحة"];
@@ -181,6 +187,7 @@
   var featured = $("featured");
   var dots = $("dots");
   var featuredWrap = $("featuredWrap");
+  var dlLabelEl = $("sheetDlLabel");
   var input = $("q");
   var clearBtn = $("clearQ");
   var empty = $("empty");
@@ -214,6 +221,16 @@
   /* ---------- helpers ---------- */
   function hasApk(app) {
     return !!app.apk;
+  }
+
+  /* كل أزرار التحميل بتقول «تحميل للأندرويد» وبتفتح في تاب جديد.
+     لو تطبيق احتاج نص تاني: apkLabel، أو تنزيل مباشر: apkNewTab: false. */
+  function dlLabel(app) {
+    return app.apkLabel || "تحميل للأندرويد";
+  }
+
+  function dlTarget(app) {
+    return app.apkNewTab === false ? " download" : ' target="_blank" rel="noopener"';
   }
 
   function sizeLabel(app) {
@@ -324,7 +341,7 @@
       var banner = el("article", "banner");
       banner.style.background = app.gradient || DEFAULT_GRADIENT;
       var actions = hasApk(app)
-        ? '<a class="btn-pill btn-pill-solid" href="' + esc(app.apk) + '" download>' + ICON_DL + "تحميل</a>" +
+        ? '<a class="btn-pill btn-pill-solid" href="' + esc(app.apk) + '"' + dlTarget(app) + ">" + ICON_DL + dlLabel(app) + "</a>" +
           '<a class="btn-pill btn-pill-ghost" href="' + esc(app.web) + '" target="_blank" rel="noopener">فتح</a>'
         : '<a class="btn-pill btn-pill-solid" href="' + esc(app.web) + '" target="_blank" rel="noopener">' + ICON_OPEN + "فتح</a>";
 
@@ -399,7 +416,7 @@
         '" target="_blank" rel="noopener">فتح</a></div>';
     }
     return '<div class="card-actions">' +
-      '<a class="btn-sm btn-dl" href="' + esc(app.apk) + '" download>تحميل</a>' +
+      '<a class="btn-sm btn-dl is-wide" href="' + esc(app.apk) + '"' + dlTarget(app) + ">" + dlLabel(app) + "</a>" +
       '<a class="btn-sm btn-open" href="' + esc(app.web) + '" target="_blank" rel="noopener">فتح</a>' +
       "</div>";
   }
@@ -478,6 +495,16 @@
     if (hasApk(app)) {
       dl.hidden = false;
       dl.href = app.apk;
+      dlLabelEl.textContent = dlLabel(app);
+      if (app.apkNewTab === false) {
+        dl.removeAttribute("target");
+        dl.removeAttribute("rel");
+        dl.setAttribute("download", "");
+      } else {
+        dl.setAttribute("target", "_blank");
+        dl.setAttribute("rel", "noopener");
+        dl.removeAttribute("download");
+      }
       open.className = "btn-lg btn-lg-ghost";
       $("sheetNote").textContent = "ملف APK بيتثبت على أندرويد بس. على الآيفون استخدم «فتح» وبعدين «إضافة إلى الشاشة الرئيسية» من زر المشاركة.";
     } else {

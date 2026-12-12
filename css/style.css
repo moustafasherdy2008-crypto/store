@@ -380,6 +380,13 @@ a:focus-visible,button:focus-visible,.card:focus-visible{outline:2px solid var(-
   gap:6px;
   margin-top:2px;
 }
+.btn-sm.is-wide{
+  flex:1.45 1 0;
+  font-size:10.5px;
+  padding:0 6px;
+  letter-spacing:-.2px;
+}
+
 .btn-sm{
   flex:1 1 0;
   min-width:0;
