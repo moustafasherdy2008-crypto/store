@@ -58,9 +58,9 @@
       icon192: "assets/icons/gymverse-192.png",
       icon512: "assets/icons/gymverse-512.png",
       web: "https://moustafasherdy2008-crypto.github.io/gymverse/",
-      apk: "https://github.com/moustafasherdy2008-crypto/gymverse/releases/download/v1.1/GYMVERSE-1.1.apk",
-      bytes: 3856503,
-      version: "1.1",
+      apk: "https://github.com/moustafasherdy2008-crypto/gymverse/releases/download/v1.2/GYMVERSE-1.2.apk",
+      bytes: 1783920,
+      version: "1.2",
       featured: true,
       flag: "جديد",
       gradient: "linear-gradient(135deg,#0a0c08 0%,#2b3a12 100%)"
