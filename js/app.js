@@ -25,8 +25,8 @@
       apk: null,
       bytes: null,
       version: null,
-      featured: false,
-      flag: "",
+      featured: true,
+      flag: "جديد",
       gradient: "linear-gradient(135deg,#0a0c08 0%,#2b3a12 100%)"
     },
     {
