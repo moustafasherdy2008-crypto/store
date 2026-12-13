@@ -85,6 +85,14 @@ window.STORE_KB = {
       summary: {
         en: "A counter for blessings on the Prophet ﷺ that keeps today's count and the total, a reminder after each prayer based on your city's times, an extra reminder every hour, two or three if you want, and it pauses by itself from midnight to 5am. It includes wordings for the salawat, and it all works offline."
       }
+    },
+    attawi: {
+      ar: ["العطوي", "البرجندي", "العطوي البرجندي", "المارد", "مارد", "لعبة تخمين", "تخمين", "نعم ولا", "اكيناتور"],
+      en: ["attawi", "burjundi", "attawi burjundi", "genie", "guessing game", "guess", "akinator", "yes no", "twenty questions"],
+      tag: { en: "Arabic guessing game where a genie asks yes/no questions" },
+      summary: {
+        en: "An Arabic guessing game in the genie style: think of a fruit, a vegetable, an animal, a famous person or a thing, and the genie asks yes/no questions and tries to work out what is on your mind. It carries 100 items and 69 questions, and when it guesses wrong you can tell it the answer and it remembers it next time. There is a sound toggle, you can add the thing you were thinking of to the game itself, and it works offline."
+      }
     }
   },
 

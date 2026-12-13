@@ -58,9 +58,9 @@
       icon192: "assets/icons/gymverse-192.png",
       icon512: "assets/icons/gymverse-512.png",
       web: "https://moustafasherdy2008-crypto.github.io/gymverse/",
-      apk: "https://github.com/moustafasherdy2008-crypto/gymverse/releases/download/v1.2/GYMVERSE-1.2.apk",
-      bytes: 1783920,
-      version: "1.2",
+      apk: "https://github.com/moustafasherdy2008-crypto/gymverse/releases/download/v1.1/GYMVERSE-1.1.apk",
+      bytes: 3856503,
+      version: "1.1",
       featured: true,
       flag: "جديد",
       gradient: "linear-gradient(135deg,#0a0c08 0%,#2b3a12 100%)"
@@ -134,21 +134,21 @@
       gradient: "linear-gradient(135deg,#0b4a39 0%,#0f7355 100%)"
     },
     {
-      id: "store",
-      name: "متجر تطبيقاتي",
-      short: "المتجر نفسه كتطبيق أندرويد",
-      tagline: "نفس المتجر اللي بتفتحه من المتصفح، بس كتطبيق على الموبايل.",
-      desc: "تطبيق المتجر: بيفتح على كل تطبيقاتك في مكان واحد، وتقدر تحمّل أي تطبيق أو تفتح نسخته اللي في المتصفح. نفس المحتوى اللي في صفحة المتجر بالظبط، وبيشتغل من غير إنترنت بعد أول فتح.",
-      cat: "أدوات",
-      icon192: "assets/icons/store-192.png",
-      icon512: "assets/icons/store-512.png",
-      web: "https://moustafasherdy2008-crypto.github.io/store/",
-      apk: "https://github.com/moustafasherdy2008-crypto/store/releases/download/v1.3/MyAppsStore-1.3.apk",
-      bytes: 45956,
-      version: "1.3",
+      id: "attawi",
+      name: "العطوي البرجندي",
+      short: "لعبة تخمين بأسئلة نعم ولا",
+      tagline: "المارد البرجندي بيخمّن اللي في دماغك بأسئلة نعم ولا.",
+      desc: "لعبة تخمين بالعربي على طريقة المارد: فكّر في فاكهة أو خضار أو حيوان أو شخص مشهور أو أي حاجة، والمارد يسألك أسئلة نعم ولا ويحاول يعرف اللي في دماغك. عنده ١٠٠ حاجة في القاعدة (أشخاص وحيوانات وفواكه وخضار وحاجات) و٦٩ سؤال. لو غلط تقدر تقوله الإجابة وهو يحفظها ويفتكرها المرة الجاية. فيه زرار للصوت، وتقدر تضيف الحاجة اللي كنت بتفكر فيها للعبة نفسها. بيشتغل من غير إنترنت.",
+      cat: "ألعاب",
+      icon192: "assets/icons/attawi-192.png",
+      icon512: "assets/icons/attawi-512.png",
+      web: "https://moustafasherdy2008-crypto.github.io/attawi-burjundi/",
+      apk: "https://github.com/moustafasherdy2008-crypto/attawi-burjundi/releases/download/v1.0.0/attawi-burjundi.apk",
+      bytes: 3618862,
+      version: "1.0.0",
       featured: false,
       flag: "جديد",
-      gradient: "linear-gradient(135deg,#04120c 0%,#0f7a4f 100%)"
+      gradient: "linear-gradient(135deg,#38040e 0%,#6d1424 60%,#a3243c 100%)"
     }
   ];
 
